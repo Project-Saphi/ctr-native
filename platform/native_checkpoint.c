@@ -785,7 +785,7 @@ internal void NativeCheckpoint_RelocateDriver(const struct NativeCheckpointHeade
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, underDriver),
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, lastValid),
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, terrainMeta1),
-	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, terrainMeta2),
+	    NATIVE_CHECKPOINT_FIELD_PTR_OR_IMAGE(struct Driver, terrainMeta2),
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, instBigNum),
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, instFruitDisp),
 	    NATIVE_CHECKPOINT_FIELD_PTR(struct Driver, thCloud),
